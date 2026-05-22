@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #071326; color: #f8fbff; }
+.app { min-height: 100vh; padding: 36px; background: radial-gradient(circle at top left, rgba(19,118,242,.5), transparent 35%), linear-gradient(135deg, #071326, #0d1c35 55%, #092a62); }
+.hero { display: grid; grid-template-columns: 1fr minmax(320px, 520px); gap: 34px; align-items: center; max-width: 1180px; margin: 0 auto 30px; }
+.eyebrow { display: inline-flex; gap: 8px; align-items: center; color: #ffd458; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+h1 { font-size: clamp(42px, 7vw, 82px); line-height: .95; margin: 10px 0 18px; letter-spacing: -0.06em; }
+.subtitle { max-width: 650px; color: #c9d7ea; font-size: 18px; line-height: 1.7; }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+button { font: inherit; cursor: pointer; border: 0; }
+.primary, .secondary { display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border-radius: 18px; font-weight: 800; transition: transform .18s ease, box-shadow .18s ease; }
+.primary { color: #071326; background: #ffd458; box-shadow: 0 18px 40px rgba(255, 196, 48, .25); }
+.secondary { color: #fff; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); }
+.primary:hover, .secondary:hover, .chip:hover { transform: translateY(-2px); }
+.preview-card { padding: 18px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); border-radius: 34px; box-shadow: 0 30px 90px rgba(0,0,0,.38); }
+.goat-stage { position: relative; width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: 28px; background: #0c6af2; }
+.layer { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; user-select: none; pointer-events: none; }
+.builder { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+.control-group { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.14); border-radius: 24px; padding: 18px; }
+.control-group h3 { margin: 0 0 14px; font-size: 15px; color: #ffd458; letter-spacing: .05em; text-transform: uppercase; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip { padding: 10px 14px; border-radius: 999px; color: #eaf3ff; background: rgba(255,255,255,.11); border: 1px solid rgba(255,255,255,.12); }
+.chip.active { color: #071326; background: #fff; font-weight: 800; }
+@media (max-width: 850px) { .app { padding: 22px; } .hero { grid-template-columns: 1fr; } }
